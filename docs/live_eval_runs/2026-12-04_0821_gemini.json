@@ -1,0 +1,590 @@
+{
+ "provider": {
+  "configured": true,
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "fallback_models": [
+   "gemini-3.5-flash",
+   "gemini-3.1-flash-lite"
+  ]
+ },
+ "translation": [
+  {
+   "id": "en-term-friction",
+   "pair": "en→hi",
+   "source": "Friction between the brake pads and the wheel slows down a bicycle.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "output": "ब्रेक पैड और पहिए के बीच का घर्षण साइकिल की गति को धीमा कर देता है।",
+   "seconds": 5.3,
+   "script_share": 1.0,
+   "numbers_missing": [],
+   "keep_missing": [],
+   "paragraphs_same": true,
+   "warnings": [],
+   "glossary": [
+    {
+     "term": "friction",
+     "expected": "घर्षण",
+     "reviewed": false,
+     "used": true
+    }
+   ],
+   "auto_pass": true
+  },
+  {
+   "id": "en-term-friction",
+   "pair": "en→kn",
+   "source": "Friction between the brake pads and the wheel slows down a bicycle.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "output": "ಬ್ರೇಕ್ ಪ್ಯಾಡ್‌ಗಳು ಮತ್ತು ಚಕ್ರದ ನಡುವಿನ ಘರ್ಷಣೆಯು ಸೈಕಲ್ ಅನ್ನು ನಿಧಾನಗೊಳಿಸುತ್ತದೆ.",
+   "seconds": 1.7,
+   "script_share": 1.0,
+   "numbers_missing": [],
+   "keep_missing": [],
+   "paragraphs_same": true,
+   "warnings": [],
+   "glossary": [],
+   "auto_pass": true
+  },
+  {
+   "id": "en-term-friction",
+   "pair": "en→te",
+   "source": "Friction between the brake pads and the wheel slows down a bicycle.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "output": "బ్రేక్ ప్యాడ్లకు మరియు చక్రానికి మధ్య ఉండే ఘర్షణ సైకిలు వేగాన్ని తగ్గిస్తుంది.",
+   "seconds": 3.1,
+   "script_share": 1.0,
+   "numbers_missing": [],
+   "keep_missing": [],
+   "paragraphs_same": true,
+   "warnings": [],
+   "glossary": [],
+   "auto_pass": true
+  },
+  {
+   "id": "en-term-force",
+   "pair": "en→hi",
+   "source": "A force can change the speed or the direction of a moving object.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "output": "एक बल किसी गतिमान वस्तु की चाल या दिशा को बदल सकता है।",
+   "seconds": 3.0,
+   "script_share": 1.0,
+   "numbers_missing": [],
+   "keep_missing": [],
+   "paragraphs_same": true,
+   "warnings": [
+    "These units are missing from the translation: A."
+   ],
+   "glossary": [
+    {
+     "term": "force",
+     "expected": "बल",
+     "reviewed": false,
+     "used": true
+    }
+   ],
+   "auto_pass": true
+  },
+  {
+   "id": "en-term-force",
+   "pair": "en→kn",
+   "source": "A force can change the speed or the direction of a moving object.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "output": "ಒಂದು ಬಲವು ಚಲಿಸುತ್ತಿರುವ ವಸ್ತುವಿನ ವೇಗವನ್ನು ಅಥವಾ ದಿಕ್ಕನ್ನು ಬದಲಾಯಿಸಬಹುದು.",
+   "seconds": 3.8,
+   "script_share": 1.0,
+   "numbers_missing": [],
+   "keep_missing": [],
+   "paragraphs_same": true,
+   "warnings": [
+    "These units are missing from the translation: A."
+   ],
+   "glossary": [],
+   "auto_pass": true
+  },
+  {
+   "id": "en-term-force",
+   "pair": "en→te",
+   "source": "A force can change the speed or the direction of a moving object.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "output": "ఒక బలం కదులుతున్న వస్తువు వేగాన్ని లేదా దిశను మార్చగలదు.",
+   "seconds": 2.1,
+   "script_share": 1.0,
+   "numbers_missing": [],
+   "keep_missing": [],
+   "paragraphs_same": true,
+   "warnings": [
+    "These units are missing from the translation: A."
+   ],
+   "glossary": [],
+   "auto_pass": true
+  },
+  {
+   "id": "en-term-motion",
+   "pair": "en→hi",
+   "source": "The motion of a bullock cart is slower on a muddy road.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "output": "कीचड़ वाले रास्ते पर बैलगाड़ी की गति धीमी होती है।",
+   "seconds": 4.6,
+   "script_share": 1.0,
+   "numbers_missing": [],
+   "keep_missing": [],
+   "paragraphs_same": true,
+   "warnings": [],
+   "glossary": [
+    {
+     "term": "motion",
+     "expected": "गति",
+     "reviewed": false,
+     "used": true
+    }
+   ],
+   "auto_pass": true
+  },
+  {
+   "id": "en-term-motion",
+   "pair": "en→kn",
+   "source": "The motion of a bullock cart is slower on a muddy road.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "output": "ಸೇಡಿರುವ ರಸ್ತೆಯಲ್ಲಿ ಎತ್ತಿನ ಗಾಡಿಯ ಚಲನೆಯು ನಿಧಾನವಾಗಿರುತ್ತದೆ.",
+   "seconds": 2.7,
+   "script_share": 1.0,
+   "numbers_missing": [],
+   "keep_missing": [],
+   "paragraphs_same": true,
+   "warnings": [],
+   "glossary": [
+    {
+     "term": "motion",
+     "expected": "ಚಲನೆ",
+     "reviewed": false,
+     "used": true
+    }
+   ],
+   "auto_pass": true
+  },
+  {
+   "id": "en-term-motion",
+   "pair": "en→te",
+   "source": "The motion of a bullock cart is slower on a muddy road.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "output": "బులక్రాన్ యొక్క చలనం బురద రోడ్డుపై నెమ్మదిగా ఉంటుంది.",
+   "seconds": 1.6,
+   "script_share": 1.0,
+   "numbers_missing": [],
+   "keep_missing": [],
+   "paragraphs_same": true,
+   "warnings": [],
+   "glossary": [
+    {
+     "term": "motion",
+     "expected": "చలనం",
+     "reviewed": false,
+     "used": true
+    }
+   ],
+   "auto_pass": true
+  },
+  {
+   "id": "en-term-gravity",
+   "pair": "en→hi",
+   "source": "Gravity pulls a mango from the tree towards the ground.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "output": "गुरुत्वाकर्षण पेड़ से एक आम को जमीन की ओर खींचता है।",
+   "seconds": 5.4,
+   "script_share": 1.0,
+   "numbers_missing": [],
+   "keep_missing": [],
+   "paragraphs_same": true,
+   "warnings": [],
+   "glossary": [
+    {
+     "term": "gravity",
+     "expected": "गुरुत्व",
+     "reviewed": false,
+     "used": true
+    }
+   ],
+   "auto_pass": true
+  },
+  {
+   "id": "en-term-gravity",
+   "pair": "en→kn",
+   "source": "Gravity pulls a mango from the tree towards the ground.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "output": "ಗುರುತ್ವಾಕರ್ಷಣೆಯು ಮರದಿಂದ ಮಾವಿನಹಣ್ಣನ್ನು ನೆಲದ ಕಡೆಗೆ ಎಳೆಯುತ್ತದೆ.",
+   "seconds": 6.3,
+   "script_share": 1.0,
+   "numbers_missing": [],
+   "keep_missing": [],
+   "paragraphs_same": true,
+   "warnings": [],
+   "glossary": [
+    {
+     "term": "gravity",
+     "expected": "ಗುರುತ್ವ",
+     "reviewed": false,
+     "used": true
+    }
+   ],
+   "auto_pass": true
+  },
+  {
+   "id": "en-term-gravity",
+   "pair": "en→te",
+   "source": "Gravity pulls a mango from the tree towards the ground.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "output": "గురుత్వాకర్షణ శక్తి చెట్టు నుండి మామిడిపండ్లను నేలవైపు లాగుతుంది.",
+   "seconds": 1.8,
+   "script_share": 1.0,
+   "numbers_missing": [],
+   "keep_missing": [],
+   "paragraphs_same": true,
+   "warnings": [],
+   "glossary": [
+    {
+     "term": "gravity",
+     "expected": "గురుత్వం",
+     "reviewed": false,
+     "used": false
+    }
+   ],
+   "auto_pass": true
+  },
+  {
+   "id": "en-term-energy",
+   "pair": "en→hi",
+   "source": "A solar panel changes light energy into electrical energy.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "output": "एक सोलर पैनल प्रकाश ऊर्जा को विद्युत ऊर्जा में बदलता है।",
+   "seconds": 2.9,
+   "script_share": 1.0,
+   "numbers_missing": [],
+   "keep_missing": [],
+   "paragraphs_same": true,
+   "warnings": [
+    "These units are missing from the translation: A."
+   ],
+   "glossary": [
+    {
+     "term": "energy",
+     "expected": "ऊर्जा",
+     "reviewed": false,
+     "used": true
+    }
+   ],
+   "auto_pass": true
+  },
+  {
+   "id": "en-term-energy",
+   "pair": "en→kn",
+   "source": "A solar panel changes light energy into electrical energy.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "output": "ಸೋರಾರ್ ಪ್ಯಾನೆಲ್ ಬೆಳಕಿನ ಶಕ್ತಿಯನ್ನು ವಿದ್ಯುತ್ ಶಕ್ತಿಯಾಗಿ ಪರಿವರ್ತಿಸುತ್ತದೆ.",
+   "seconds": 3.1,
+   "script_share": 1.0,
+   "numbers_missing": [],
+   "keep_missing": [],
+   "paragraphs_same": true,
+   "warnings": [
+    "These units are missing from the translation: A."
+   ],
+   "glossary": [],
+   "auto_pass": true
+  },
+  {
+   "id": "en-term-energy",
+   "pair": "en→te",
+   "source": "A solar panel changes light energy into electrical energy.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "output": "సారలార్ ప్యానెల్ కాంతి శక్తిని విద్యుత్ శక్తిగా మారుస్తుంది.",
+   "seconds": 1.7,
+   "script_share": 1.0,
+   "numbers_missing": [],
+   "keep_missing": [],
+   "paragraphs_same": true,
+   "warnings": [
+    "These units are missing from the translation: A."
+   ],
+   "glossary": [],
+   "auto_pass": true
+  },
+  {
+   "id": "en-term-pressure",
+   "pair": "en→hi",
+   "source": "The pressure inside a pressure cooker raises the boiling point of water to about 120 °C.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "output": "प्रेशर कुकर के अंदर का दबाव पानी के क्वथनांक को लगभग 120 °C तक बढ़ा देता है।",
+   "seconds": 2.3,
+   "script_share": 0.97,
+   "numbers_missing": [],
+   "keep_missing": [],
+   "paragraphs_same": true,
+   "warnings": [],
+   "glossary": [
+    {
+     "term": "pressure",
+     "expected": "दाब",
+     "reviewed": false,
+     "used": false
+    }
+   ],
+   "auto_pass": true
+  },
+  {
+   "id": "en-term-pressure",
+   "pair": "en→kn",
+   "source": "The pressure inside a pressure cooker raises the boiling point of water to about 120 °C.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "output": "ಪ್ರೆಶರ್ ಕುಕ್ಕರ್ ಒಳಗಿನ ಒತ್ತಡವು ನೀರಿನ ಕುದಿಯುವ ಬಿಂದುವನ್ನು ಸುಮಾರು 120 °C ಗೆ ಏರಿಸುತ್ತದೆ.",
+   "seconds": 8.2,
+   "script_share": 0.97,
+   "numbers_missing": [],
+   "keep_missing": [],
+   "paragraphs_same": true,
+   "warnings": [],
+   "glossary": [],
+   "auto_pass": true
+  },
+  {
+   "id": "en-term-pressure",
+   "pair": "en→te",
+   "source": "The pressure inside a pressure cooker raises the boiling point of water to about 120 °C.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "output": "ప్రెషర్ కుక్కర్ లోపల ఉండే పీడనం నీటి మరుగు స్థానాన్ని దాదాపు 120 °Cకి పెంచుతుంది.",
+   "seconds": 4.4,
+   "script_share": 0.97,
+   "numbers_missing": [],
+   "keep_missing": [],
+   "paragraphs_same": true,
+   "warnings": [],
+   "glossary": [],
+   "auto_pass": true
+  },
+  {
+   "id": "en-term-acceleration",
+   "pair": "en→hi",
+   "source": "When the cyclist pedals harder, the acceleration of the bicycle increases.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "output": "जब साइकिल चालक अधिक ज़ोर से पैडल मारता है, तो साइकिल का त्वरण बढ़ जाता है।",
+   "seconds": 3.0,
+   "script_share": 1.0,
+   "numbers_missing": [],
+   "keep_missing": [],
+   "paragraphs_same": true,
+   "warnings": [],
+   "glossary": [
+    {
+     "term": "acceleration",
+     "expected": "त्वरण",
+     "reviewed": false,
+     "used": true
+    }
+   ],
+   "auto_pass": true
+  },
+  {
+   "id": "en-term-acceleration",
+   "pair": "en→kn",
+   "source": "When the cyclist pedals harder, the acceleration of the bicycle increases.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "output": "ಸೈಕಲ್ ಸವಾರನು ಹೆಚ್ಚು ವೇಗವಾಗಿ ತುಳಿದಾಗ (ಪೆಡಲ್ ಮಾಡಿದಾಗ), ಸೈಕಲ್‌ನ ವೇಗೋತ್ಕರ್ಷವು ಹೆಚ್ಚಾಗುತ್ತದೆ.",
+   "seconds": 29.7,
+   "script_share": 1.0,
+   "numbers_missing": [],
+   "keep_missing": [],
+   "paragraphs_same": true,
+   "warnings": [],
+   "glossary": [],
+   "auto_pass": true
+  },
+  {
+   "id": "en-term-acceleration",
+   "pair": "en→te",
+   "source": "When the cyclist pedals harder, the acceleration of the bicycle increases.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "output": "సైక్లిస్ట్ గట్టిగా తొక్కినప్పుడు, సైకిల్ యొక్క త్వరణం పెరుగుతుంది.",
+   "seconds": 2.0,
+   "script_share": 1.0,
+   "numbers_missing": [],
+   "keep_missing": [],
+   "paragraphs_same": true,
+   "warnings": [],
+   "glossary": [],
+   "auto_pass": true
+  },
+  {
+   "id": "en-term-photosynthesis",
+   "pair": "en→hi",
+   "source": "Photosynthesis lets green leaves make food using sunlight, water and carbon dioxide.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "output": "प्रकाश संश्लेषण हरी पत्तियों को सूर्य के प्रकाश, पानी और कार्बन डाइऑक्साइड का उपयोग करके भोजन बनाने की अनुमति देता है।",
+   "seconds": 5.1,
+   "script_share": 1.0,
+   "numbers_missing": [],
+   "keep_missing": [],
+   "paragraphs_same": true,
+   "warnings": [],
+   "glossary": [
+    {
+     "term": "photosynthesis",
+     "expected": "प्रकाश संश्लेषण",
+     "reviewed": false,
+     "used": true
+    }
+   ],
+   "auto_pass": true
+  },
+  {
+   "id": "en-term-photosynthesis",
+   "pair": "en→kn",
+   "source": "Photosynthesis lets green leaves make food using sunlight, water and carbon dioxide.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "output": "ಫೋಟೊಸಿಂಥೆಸಿಸ್ ಹಸಿರು ಎಲೆಗಳಿಗೆ ಸೂರ್ಯನ ಬೆಳಕು, ನೀರು ಮತ್ತು ಇಂಗಾಲದ ಡೈಆಕ್ಸೈಡ್ ಬಳಸಿ ಆಹಾರ ತಯಾರಿಸಲು ಅನುವು ಮಾಡಿಕೊಡುತ್ತದೆ.",
+   "seconds": 3.4,
+   "script_share": 1.0,
+   "numbers_missing": [],
+   "keep_missing": [],
+   "paragraphs_same": true,
+   "warnings": [],
+   "glossary": [],
+   "auto_pass": true
+  },
+  {
+   "id": "en-term-photosynthesis",
+   "pair": "en→te",
+   "source": "Photosynthesis lets green leaves make food using sunlight, water and carbon dioxide.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "output": "కిరణజన్య సంయోగక్రియ ఆకుపచ్చని ఆకులు సూర్యరైంతి, నీరు మరియు కార్బన్ డయాక్సైడ్ ఉపయోగించి ఆహారాన్ని తయారు చేయడానికి అనుమతిస్తుంది.",
+   "seconds": 3.5,
+   "script_share": 1.0,
+   "numbers_missing": [],
+   "keep_missing": [],
+   "paragraphs_same": true,
+   "warnings": [],
+   "glossary": [],
+   "auto_pass": true
+  },
+  {
+   "id": "en-term-respiration",
+   "pair": "en→hi",
+   "source": "During respiration, our cells release energy from food.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "output": "श्वसन के दौरान, हमारी कोशिकाएँ भोजन से ऊर्जा मुक्त करती हैं।",
+   "seconds": 1.9,
+   "script_share": 1.0,
+   "numbers_missing": [],
+   "keep_missing": [],
+   "paragraphs_same": true,
+   "warnings": [],
+   "glossary": [
+    {
+     "term": "respiration",
+     "expected": "श्वसन",
+     "reviewed": false,
+     "used": true
+    }
+   ],
+   "auto_pass": true
+  },
+  {
+   "id": "en-term-respiration",
+   "pair": "en→kn",
+   "source": "During respiration, our cells release energy from food.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "output": "ಉಸಿರಾಟದ ಸಮಯದಲ್ಲಿ, ನಮ್ಮ ಜೀವಕೋಶಗಳು ಆಹಾರದಿಂದ ಶಕ್ತಿಯನ್ನು ಬಿಡುಗಡೆ ಮಾಡುತ್ತವೆ.",
+   "seconds": 3.9,
+   "script_share": 1.0,
+   "numbers_missing": [],
+   "keep_missing": [],
+   "paragraphs_same": true,
+   "warnings": [],
+   "glossary": [
+    {
+     "term": "respiration",
+     "expected": "ಉಸಿರಾಟ",
+     "reviewed": false,
+     "used": true
+    }
+   ],
+   "auto_pass": true
+  },
+  {
+   "id": "en-term-respiration",
+   "pair": "en→te",
+   "source": "During respiration, our cells release energy from food.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "output": "శ్వాసక్రియ సమయంలో, మన కణాలు ఆహారం నుండి శక్తిని విడుదల చేస్తాయి.",
+   "seconds": 1.7,
+   "script_share": 1.0,
+   "numbers_missing": [],
+   "keep_missing": [],
+   "paragraphs_same": true,
+   "warnings": [],
+   "glossary": [
+    {
+     "term": "respiration",
+     "expected": "శ్వాసక్రియ",
+     "reviewed": false,
+     "used": true
+    }
+   ],
+   "auto_pass": true
+  }
+ ],
+ "content": []
+}

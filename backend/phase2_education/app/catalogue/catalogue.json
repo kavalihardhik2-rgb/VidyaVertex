@@ -1,0 +1,58 @@
+{
+  "_comment": "Suggested presets only. Users can always type any custom subject, chapter or topic; the AI generates content dynamically from whatever is entered.",
+  "subject_groups": [
+    {"id": "languages", "name": "Languages", "subjects": [
+      {"name": "English", "topics": ["Grammar", "Vocabulary", "Comprehension", "Writing Skills", "Poetry"]},
+      {"name": "Hindi", "topics": ["व्याकरण (Grammar)", "शब्द भंडार (Vocabulary)", "अपठित गद्यांश (Comprehension)"]},
+      {"name": "Kannada", "topics": ["ವ್ಯಾಕರಣ (Grammar)", "ಪದಸಂಪತ್ತು (Vocabulary)", "ಗ್ರಹಿಕೆ (Comprehension)"]},
+      {"name": "Telugu", "topics": ["వ్యాకరణం (Grammar)", "పదజాలం (Vocabulary)", "అవగాహన (Comprehension)"]},
+      {"name": "Tamil", "topics": []},
+      {"name": "Malayalam", "topics": []},
+      {"name": "Sanskrit", "topics": []},
+      {"name": "Other Languages", "topics": []}
+    ]},
+    {"id": "mathematics", "name": "Mathematics", "subjects": [
+      {"name": "Mathematics", "topics": ["Algebra", "Geometry", "Fractions", "Trigonometry", "Statistics", "Probability", "Calculus"]},
+      {"name": "Applied Mathematics", "topics": ["Algebra", "Statistics", "Probability", "Calculus"]}
+    ]},
+    {"id": "science", "name": "Science", "subjects": [
+      {"name": "Physics", "topics": ["Motion", "Force and Energy", "Electricity"]},
+      {"name": "Chemistry", "topics": ["Chemical Reactions", "Acids and Bases"]},
+      {"name": "Biology", "topics": ["Human Body", "Plants and Animals", "Genetics"]}
+    ]},
+    {"id": "social_science", "name": "Social Science", "subjects": [
+      {"name": "History", "topics": []},
+      {"name": "Geography", "topics": []},
+      {"name": "Political Science", "topics": []},
+      {"name": "Civics", "topics": []}
+    ]},
+    {"id": "commerce", "name": "Commerce", "subjects": [
+      {"name": "Accountancy", "topics": []},
+      {"name": "Economics", "topics": []},
+      {"name": "Business Studies", "topics": []}
+    ]},
+    {"id": "computer_science", "name": "Computer Science and Technology", "subjects": [
+      {"name": "Computer Science", "topics": []},
+      {"name": "Programming", "topics": []},
+      {"name": "Artificial Intelligence", "topics": []},
+      {"name": "Machine Learning", "topics": []},
+      {"name": "Information Technology", "topics": []}
+    ]},
+    {"id": "other", "name": "Other Subjects", "subjects": [
+      {"name": "Environmental Studies", "topics": ["Plants", "Animals", "Environment"]},
+      {"name": "General Knowledge", "topics": []},
+      {"name": "Moral Science", "topics": []}
+    ]}
+  ],
+  "academic_levels": [
+    {"id": "primary", "name": "Primary School", "classes": [1, 2, 3, 4, 5],
+     "guidance": "Very short sentences, everyday words, concrete examples from home, school and nature. Avoid jargon; if a technical word is needed, explain it simply. No abstract notation unless essential."},
+    {"id": "middle", "name": "Middle School", "classes": [6, 7, 8],
+     "guidance": "Clear sentences, introduce subject vocabulary with definitions, relatable real-life examples, simple step-by-step reasoning."},
+    {"id": "secondary", "name": "Secondary School", "classes": [9, 10],
+     "guidance": "Standard textbook vocabulary, precise definitions, worked examples, formulas where relevant, connections between concepts."},
+    {"id": "higher_secondary", "name": "Higher Secondary School", "classes": [11, 12],
+     "guidance": "Technical terminology used correctly, rigorous explanations, derivations or deeper reasoning where relevant, applications and nuance."}
+  ],
+  "difficulty_levels": ["easy", "medium", "hard"]
+}

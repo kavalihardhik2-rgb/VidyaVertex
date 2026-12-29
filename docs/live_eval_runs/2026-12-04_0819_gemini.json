@@ -1,0 +1,307 @@
+{
+ "provider": {
+  "configured": true,
+  "provider": "gemini",
+  "model": "gemini-2.5-flash"
+ },
+ "translation": [
+  {
+   "id": "en-term-friction",
+   "pair": "en→hi",
+   "source": "Friction between the brake pads and the wheel slows down a bicycle.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "error": "Google Gemini could not find the configured model. Check the model name in this backend's .env file.",
+   "auto_pass": false,
+   "seconds": 1.3
+  },
+  {
+   "id": "en-term-friction",
+   "pair": "en→kn",
+   "source": "Friction between the brake pads and the wheel slows down a bicycle.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "error": "Google Gemini could not find the configured model. Check the model name in this backend's .env file.",
+   "auto_pass": false,
+   "seconds": 0.7
+  },
+  {
+   "id": "en-term-friction",
+   "pair": "en→te",
+   "source": "Friction between the brake pads and the wheel slows down a bicycle.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "error": "Google Gemini could not find the configured model. Check the model name in this backend's .env file.",
+   "auto_pass": false,
+   "seconds": 0.7
+  },
+  {
+   "id": "en-term-force",
+   "pair": "en→hi",
+   "source": "A force can change the speed or the direction of a moving object.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "error": "Google Gemini could not find the configured model. Check the model name in this backend's .env file.",
+   "auto_pass": false,
+   "seconds": 0.7
+  },
+  {
+   "id": "en-term-force",
+   "pair": "en→kn",
+   "source": "A force can change the speed or the direction of a moving object.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "error": "Google Gemini could not find the configured model. Check the model name in this backend's .env file.",
+   "auto_pass": false,
+   "seconds": 0.6
+  },
+  {
+   "id": "en-term-force",
+   "pair": "en→te",
+   "source": "A force can change the speed or the direction of a moving object.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "error": "Google Gemini could not find the configured model. Check the model name in this backend's .env file.",
+   "auto_pass": false,
+   "seconds": 0.7
+  },
+  {
+   "id": "en-term-motion",
+   "pair": "en→hi",
+   "source": "The motion of a bullock cart is slower on a muddy road.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "error": "Google Gemini could not find the configured model. Check the model name in this backend's .env file.",
+   "auto_pass": false,
+   "seconds": 0.8
+  },
+  {
+   "id": "en-term-motion",
+   "pair": "en→kn",
+   "source": "The motion of a bullock cart is slower on a muddy road.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "error": "Google Gemini could not find the configured model. Check the model name in this backend's .env file.",
+   "auto_pass": false,
+   "seconds": 0.6
+  },
+  {
+   "id": "en-term-motion",
+   "pair": "en→te",
+   "source": "The motion of a bullock cart is slower on a muddy road.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "error": "Google Gemini could not find the configured model. Check the model name in this backend's .env file.",
+   "auto_pass": false,
+   "seconds": 0.7
+  },
+  {
+   "id": "en-term-gravity",
+   "pair": "en→hi",
+   "source": "Gravity pulls a mango from the tree towards the ground.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "error": "Google Gemini could not find the configured model. Check the model name in this backend's .env file.",
+   "auto_pass": false,
+   "seconds": 0.8
+  },
+  {
+   "id": "en-term-gravity",
+   "pair": "en→kn",
+   "source": "Gravity pulls a mango from the tree towards the ground.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "error": "Google Gemini could not find the configured model. Check the model name in this backend's .env file.",
+   "auto_pass": false,
+   "seconds": 0.8
+  },
+  {
+   "id": "en-term-gravity",
+   "pair": "en→te",
+   "source": "Gravity pulls a mango from the tree towards the ground.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "error": "Google Gemini could not find the configured model. Check the model name in this backend's .env file.",
+   "auto_pass": false,
+   "seconds": 0.7
+  },
+  {
+   "id": "en-term-energy",
+   "pair": "en→hi",
+   "source": "A solar panel changes light energy into electrical energy.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "error": "Google Gemini could not find the configured model. Check the model name in this backend's .env file.",
+   "auto_pass": false,
+   "seconds": 1.0
+  },
+  {
+   "id": "en-term-energy",
+   "pair": "en→kn",
+   "source": "A solar panel changes light energy into electrical energy.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "error": "Google Gemini could not find the configured model. Check the model name in this backend's .env file.",
+   "auto_pass": false,
+   "seconds": 0.7
+  },
+  {
+   "id": "en-term-energy",
+   "pair": "en→te",
+   "source": "A solar panel changes light energy into electrical energy.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "error": "Google Gemini could not find the configured model. Check the model name in this backend's .env file.",
+   "auto_pass": false,
+   "seconds": 0.8
+  },
+  {
+   "id": "en-term-pressure",
+   "pair": "en→hi",
+   "source": "The pressure inside a pressure cooker raises the boiling point of water to about 120 °C.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "error": "Google Gemini could not find the configured model. Check the model name in this backend's .env file.",
+   "auto_pass": false,
+   "seconds": 1.0
+  },
+  {
+   "id": "en-term-pressure",
+   "pair": "en→kn",
+   "source": "The pressure inside a pressure cooker raises the boiling point of water to about 120 °C.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "error": "Google Gemini could not find the configured model. Check the model name in this backend's .env file.",
+   "auto_pass": false,
+   "seconds": 1.0
+  },
+  {
+   "id": "en-term-pressure",
+   "pair": "en→te",
+   "source": "The pressure inside a pressure cooker raises the boiling point of water to about 120 °C.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "error": "Google Gemini could not find the configured model. Check the model name in this backend's .env file.",
+   "auto_pass": false,
+   "seconds": 0.9
+  },
+  {
+   "id": "en-term-acceleration",
+   "pair": "en→hi",
+   "source": "When the cyclist pedals harder, the acceleration of the bicycle increases.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "error": "Google Gemini could not find the configured model. Check the model name in this backend's .env file.",
+   "auto_pass": false,
+   "seconds": 0.7
+  },
+  {
+   "id": "en-term-acceleration",
+   "pair": "en→kn",
+   "source": "When the cyclist pedals harder, the acceleration of the bicycle increases.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "error": "Google Gemini could not find the configured model. Check the model name in this backend's .env file.",
+   "auto_pass": false,
+   "seconds": 0.9
+  },
+  {
+   "id": "en-term-acceleration",
+   "pair": "en→te",
+   "source": "When the cyclist pedals harder, the acceleration of the bicycle increases.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "error": "Google Gemini could not find the configured model. Check the model name in this backend's .env file.",
+   "auto_pass": false,
+   "seconds": 1.0
+  },
+  {
+   "id": "en-term-photosynthesis",
+   "pair": "en→hi",
+   "source": "Photosynthesis lets green leaves make food using sunlight, water and carbon dioxide.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "error": "Google Gemini could not find the configured model. Check the model name in this backend's .env file.",
+   "auto_pass": false,
+   "seconds": 0.8
+  },
+  {
+   "id": "en-term-photosynthesis",
+   "pair": "en→kn",
+   "source": "Photosynthesis lets green leaves make food using sunlight, water and carbon dioxide.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "error": "Google Gemini could not find the configured model. Check the model name in this backend's .env file.",
+   "auto_pass": false,
+   "seconds": 1.0
+  },
+  {
+   "id": "en-term-photosynthesis",
+   "pair": "en→te",
+   "source": "Photosynthesis lets green leaves make food using sunlight, water and carbon dioxide.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "error": "Google Gemini could not find the configured model. Check the model name in this backend's .env file.",
+   "auto_pass": false,
+   "seconds": 0.7
+  },
+  {
+   "id": "en-term-respiration",
+   "pair": "en→hi",
+   "source": "During respiration, our cells release energy from food.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "error": "Google Gemini could not find the configured model. Check the model name in this backend's .env file.",
+   "auto_pass": false,
+   "seconds": 0.9
+  },
+  {
+   "id": "en-term-respiration",
+   "pair": "en→kn",
+   "source": "During respiration, our cells release energy from food.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "error": "Google Gemini could not find the configured model. Check the model name in this backend's .env file.",
+   "auto_pass": false,
+   "seconds": 0.8
+  },
+  {
+   "id": "en-term-respiration",
+   "pair": "en→te",
+   "source": "During respiration, our cells release energy from food.",
+   "meaning": null,
+   "human_rating_1_to_5": null,
+   "human_notes": null,
+   "error": "Google Gemini could not find the configured model. Check the model name in this backend's .env file.",
+   "auto_pass": false,
+   "seconds": 0.8
+  }
+ ],
+ "content": []
+}

@@ -1,0 +1,520 @@
+{
+  "_comment": "Capability statuses: verified | tested | experimental | not_tested | unavailable. Change a status only after testing it, and record the test in docs/PROJECT_MEMORY.md. 'tested' = passed the automated tests and a recorded live AI test (docs/live_eval_runs), but not yet reviewed by a fluent speaker; 'verified' still needs that review. 'experimental' = implemented and wired up, but output has not been reviewed by a competent speaker. text_to_speech in the browser also depends on the voices installed on each device; the frontend checks this at runtime. target_release marks the ten languages the PRD targets (English, Hindi, Kannada, Telugu, Tamil, Malayalam, Marathi, Bengali, Gujarati, Punjabi). Being a target does not make a language usable: only its capability statuses do. Status names map to the PRD as verified=verified, experimental=experimental, not_tested=untested, unavailable=disabled.",
+  "capability_definitions": {
+    "text_translation": "Translate text to/from this language through the configured AI provider",
+    "ai_generation": "Generate lessons, worksheets, quizzes, flashcards, summaries and answers in this language",
+    "speech_to_text": "Browser speech recognition (Web Speech API) for this language",
+    "text_to_speech": "Browser speech synthesis; also needs a matching voice on the device",
+    "pronunciation": "Romanised pronunciation guide generated with translations",
+    "offline_saved_content": "Open previously saved material without a network connection",
+    "offline_generation": "Translate or generate content with no network connection",
+    "language_detection": "Detect this language automatically from typed text (script check, plus AI when the script is shared by several languages)",
+    "glossary": "Curated, teacher-reviewed subject terms used as translation hints and checked by the Accuracy Guardian"
+  },
+  "languages": [
+    {
+      "code": "en",
+      "name": "English",
+      "native_name": "English",
+      "script": "Latin",
+      "bcp47": "en-IN",
+      "group": "priority",
+      "rtl": false,
+      "capabilities": {
+        "text_translation": "tested",
+        "ai_generation": "tested",
+        "speech_to_text": "experimental",
+        "text_to_speech": "experimental",
+        "pronunciation": "unavailable",
+        "offline_saved_content": "experimental",
+        "offline_generation": "unavailable",
+        "language_detection": "tested",
+        "glossary": "unavailable"
+      },
+      "target_release": true
+    },
+    {
+      "code": "hi",
+      "name": "Hindi",
+      "native_name": "हिन्दी",
+      "script": "Devanagari",
+      "bcp47": "hi-IN",
+      "group": "priority",
+      "rtl": false,
+      "capabilities": {
+        "text_translation": "tested",
+        "ai_generation": "tested",
+        "speech_to_text": "experimental",
+        "text_to_speech": "experimental",
+        "pronunciation": "experimental",
+        "offline_saved_content": "experimental",
+        "offline_generation": "unavailable",
+        "language_detection": "tested",
+        "glossary": "not_tested"
+      },
+      "target_release": true
+    },
+    {
+      "code": "kn",
+      "name": "Kannada",
+      "native_name": "ಕನ್ನಡ",
+      "script": "Kannada",
+      "bcp47": "kn-IN",
+      "group": "priority",
+      "rtl": false,
+      "capabilities": {
+        "text_translation": "tested",
+        "ai_generation": "tested",
+        "speech_to_text": "experimental",
+        "text_to_speech": "experimental",
+        "pronunciation": "experimental",
+        "offline_saved_content": "experimental",
+        "offline_generation": "unavailable",
+        "language_detection": "tested",
+        "glossary": "unavailable"
+      },
+      "target_release": true
+    },
+    {
+      "code": "te",
+      "name": "Telugu",
+      "native_name": "తెలుగు",
+      "script": "Telugu",
+      "bcp47": "te-IN",
+      "group": "priority",
+      "rtl": false,
+      "capabilities": {
+        "text_translation": "tested",
+        "ai_generation": "tested",
+        "speech_to_text": "experimental",
+        "text_to_speech": "experimental",
+        "pronunciation": "experimental",
+        "offline_saved_content": "experimental",
+        "offline_generation": "unavailable",
+        "language_detection": "tested",
+        "glossary": "unavailable"
+      },
+      "target_release": true
+    },
+    {
+      "code": "ta",
+      "name": "Tamil",
+      "native_name": "தமிழ்",
+      "script": "Tamil",
+      "bcp47": "ta-IN",
+      "group": "indian",
+      "rtl": false,
+      "capabilities": {
+        "text_translation": "not_tested",
+        "ai_generation": "not_tested",
+        "speech_to_text": "not_tested",
+        "text_to_speech": "not_tested",
+        "pronunciation": "not_tested",
+        "offline_saved_content": "experimental",
+        "offline_generation": "unavailable",
+        "language_detection": "not_tested",
+        "glossary": "unavailable"
+      },
+      "target_release": true
+    },
+    {
+      "code": "ml",
+      "name": "Malayalam",
+      "native_name": "മലയാളം",
+      "script": "Malayalam",
+      "bcp47": "ml-IN",
+      "group": "indian",
+      "rtl": false,
+      "capabilities": {
+        "text_translation": "not_tested",
+        "ai_generation": "not_tested",
+        "speech_to_text": "not_tested",
+        "text_to_speech": "not_tested",
+        "pronunciation": "not_tested",
+        "offline_saved_content": "experimental",
+        "offline_generation": "unavailable",
+        "language_detection": "not_tested",
+        "glossary": "unavailable"
+      },
+      "target_release": true
+    },
+    {
+      "code": "bn",
+      "name": "Bengali",
+      "native_name": "বাংলা",
+      "script": "Bengali",
+      "bcp47": "bn-IN",
+      "group": "indian",
+      "rtl": false,
+      "capabilities": {
+        "text_translation": "not_tested",
+        "ai_generation": "not_tested",
+        "speech_to_text": "not_tested",
+        "text_to_speech": "not_tested",
+        "pronunciation": "not_tested",
+        "offline_saved_content": "experimental",
+        "offline_generation": "unavailable",
+        "language_detection": "not_tested",
+        "glossary": "unavailable"
+      },
+      "target_release": true
+    },
+    {
+      "code": "mr",
+      "name": "Marathi",
+      "native_name": "मराठी",
+      "script": "Devanagari",
+      "bcp47": "mr-IN",
+      "group": "indian",
+      "rtl": false,
+      "capabilities": {
+        "text_translation": "not_tested",
+        "ai_generation": "not_tested",
+        "speech_to_text": "not_tested",
+        "text_to_speech": "not_tested",
+        "pronunciation": "not_tested",
+        "offline_saved_content": "experimental",
+        "offline_generation": "unavailable",
+        "language_detection": "not_tested",
+        "glossary": "unavailable"
+      },
+      "target_release": true
+    },
+    {
+      "code": "gu",
+      "name": "Gujarati",
+      "native_name": "ગુજરાતી",
+      "script": "Gujarati",
+      "bcp47": "gu-IN",
+      "group": "indian",
+      "rtl": false,
+      "capabilities": {
+        "text_translation": "not_tested",
+        "ai_generation": "not_tested",
+        "speech_to_text": "not_tested",
+        "text_to_speech": "not_tested",
+        "pronunciation": "not_tested",
+        "offline_saved_content": "experimental",
+        "offline_generation": "unavailable",
+        "language_detection": "not_tested",
+        "glossary": "unavailable"
+      },
+      "target_release": true
+    },
+    {
+      "code": "pa",
+      "name": "Punjabi",
+      "native_name": "ਪੰਜਾਬੀ",
+      "script": "Gurmukhi",
+      "bcp47": "pa-IN",
+      "group": "indian",
+      "rtl": false,
+      "capabilities": {
+        "text_translation": "not_tested",
+        "ai_generation": "not_tested",
+        "speech_to_text": "not_tested",
+        "text_to_speech": "not_tested",
+        "pronunciation": "not_tested",
+        "offline_saved_content": "experimental",
+        "offline_generation": "unavailable",
+        "language_detection": "not_tested",
+        "glossary": "unavailable"
+      },
+      "target_release": true
+    },
+    {
+      "code": "or",
+      "name": "Odia",
+      "native_name": "ଓଡ଼ିଆ",
+      "script": "Odia",
+      "bcp47": "or-IN",
+      "group": "indian",
+      "rtl": false,
+      "capabilities": {
+        "text_translation": "not_tested",
+        "ai_generation": "not_tested",
+        "speech_to_text": "not_tested",
+        "text_to_speech": "not_tested",
+        "pronunciation": "not_tested",
+        "offline_saved_content": "experimental",
+        "offline_generation": "unavailable",
+        "language_detection": "not_tested",
+        "glossary": "unavailable"
+      },
+      "target_release": false
+    },
+    {
+      "code": "as",
+      "name": "Assamese",
+      "native_name": "অসমীয়া",
+      "script": "Bengali-Assamese",
+      "bcp47": "as-IN",
+      "group": "indian",
+      "rtl": false,
+      "capabilities": {
+        "text_translation": "not_tested",
+        "ai_generation": "not_tested",
+        "speech_to_text": "not_tested",
+        "text_to_speech": "not_tested",
+        "pronunciation": "not_tested",
+        "offline_saved_content": "experimental",
+        "offline_generation": "unavailable",
+        "language_detection": "not_tested",
+        "glossary": "unavailable"
+      },
+      "target_release": false
+    },
+    {
+      "code": "ur",
+      "name": "Urdu",
+      "native_name": "اردو",
+      "script": "Perso-Arabic",
+      "bcp47": "ur-IN",
+      "group": "indian",
+      "rtl": true,
+      "capabilities": {
+        "text_translation": "not_tested",
+        "ai_generation": "not_tested",
+        "speech_to_text": "not_tested",
+        "text_to_speech": "not_tested",
+        "pronunciation": "not_tested",
+        "offline_saved_content": "experimental",
+        "offline_generation": "unavailable",
+        "language_detection": "not_tested",
+        "glossary": "unavailable"
+      },
+      "target_release": false
+    },
+    {
+      "code": "sa",
+      "name": "Sanskrit",
+      "native_name": "संस्कृतम्",
+      "script": "Devanagari",
+      "bcp47": "sa-IN",
+      "group": "indian",
+      "rtl": false,
+      "capabilities": {
+        "text_translation": "not_tested",
+        "ai_generation": "not_tested",
+        "speech_to_text": "not_tested",
+        "text_to_speech": "not_tested",
+        "pronunciation": "not_tested",
+        "offline_saved_content": "experimental",
+        "offline_generation": "unavailable",
+        "language_detection": "not_tested",
+        "glossary": "unavailable"
+      },
+      "target_release": false
+    },
+    {
+      "code": "ks",
+      "name": "Kashmiri",
+      "native_name": "कॉशुर / كٲشُر",
+      "script": "Perso-Arabic / Devanagari",
+      "bcp47": "ks-IN",
+      "group": "indian",
+      "rtl": true,
+      "capabilities": {
+        "text_translation": "not_tested",
+        "ai_generation": "not_tested",
+        "speech_to_text": "not_tested",
+        "text_to_speech": "not_tested",
+        "pronunciation": "not_tested",
+        "offline_saved_content": "experimental",
+        "offline_generation": "unavailable",
+        "language_detection": "not_tested",
+        "glossary": "unavailable"
+      },
+      "target_release": false
+    },
+    {
+      "code": "ne",
+      "name": "Nepali",
+      "native_name": "नेपाली",
+      "script": "Devanagari",
+      "bcp47": "ne-NP",
+      "group": "indian",
+      "rtl": false,
+      "capabilities": {
+        "text_translation": "not_tested",
+        "ai_generation": "not_tested",
+        "speech_to_text": "not_tested",
+        "text_to_speech": "not_tested",
+        "pronunciation": "not_tested",
+        "offline_saved_content": "experimental",
+        "offline_generation": "unavailable",
+        "language_detection": "not_tested",
+        "glossary": "unavailable"
+      },
+      "target_release": false
+    },
+    {
+      "code": "kok",
+      "name": "Konkani",
+      "native_name": "कोंकणी",
+      "script": "Devanagari",
+      "bcp47": "kok-IN",
+      "group": "indian",
+      "rtl": false,
+      "capabilities": {
+        "text_translation": "not_tested",
+        "ai_generation": "not_tested",
+        "speech_to_text": "not_tested",
+        "text_to_speech": "not_tested",
+        "pronunciation": "not_tested",
+        "offline_saved_content": "experimental",
+        "offline_generation": "unavailable",
+        "language_detection": "not_tested",
+        "glossary": "unavailable"
+      },
+      "target_release": false
+    },
+    {
+      "code": "mni",
+      "name": "Manipuri (Meitei)",
+      "native_name": "ꯃꯤꯇꯩꯂꯣꯟ / মৈতৈলোন্",
+      "script": "Meitei Mayek / Bengali",
+      "bcp47": "mni-IN",
+      "group": "indian",
+      "rtl": false,
+      "capabilities": {
+        "text_translation": "not_tested",
+        "ai_generation": "not_tested",
+        "speech_to_text": "not_tested",
+        "text_to_speech": "not_tested",
+        "pronunciation": "not_tested",
+        "offline_saved_content": "experimental",
+        "offline_generation": "unavailable",
+        "language_detection": "not_tested",
+        "glossary": "unavailable"
+      },
+      "target_release": false
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "native_name": "Français",
+      "script": "Latin",
+      "bcp47": "fr-FR",
+      "group": "international",
+      "rtl": false,
+      "capabilities": {
+        "text_translation": "not_tested",
+        "ai_generation": "not_tested",
+        "speech_to_text": "not_tested",
+        "text_to_speech": "not_tested",
+        "pronunciation": "not_tested",
+        "offline_saved_content": "experimental",
+        "offline_generation": "unavailable",
+        "language_detection": "not_tested",
+        "glossary": "unavailable"
+      },
+      "target_release": false
+    },
+    {
+      "code": "es",
+      "name": "Spanish",
+      "native_name": "Español",
+      "script": "Latin",
+      "bcp47": "es-ES",
+      "group": "international",
+      "rtl": false,
+      "capabilities": {
+        "text_translation": "not_tested",
+        "ai_generation": "not_tested",
+        "speech_to_text": "not_tested",
+        "text_to_speech": "not_tested",
+        "pronunciation": "not_tested",
+        "offline_saved_content": "experimental",
+        "offline_generation": "unavailable",
+        "language_detection": "not_tested",
+        "glossary": "unavailable"
+      },
+      "target_release": false
+    },
+    {
+      "code": "de",
+      "name": "German",
+      "native_name": "Deutsch",
+      "script": "Latin",
+      "bcp47": "de-DE",
+      "group": "international",
+      "rtl": false,
+      "capabilities": {
+        "text_translation": "not_tested",
+        "ai_generation": "not_tested",
+        "speech_to_text": "not_tested",
+        "text_to_speech": "not_tested",
+        "pronunciation": "not_tested",
+        "offline_saved_content": "experimental",
+        "offline_generation": "unavailable",
+        "language_detection": "not_tested",
+        "glossary": "unavailable"
+      },
+      "target_release": false
+    },
+    {
+      "code": "ja",
+      "name": "Japanese",
+      "native_name": "日本語",
+      "script": "Kanji / Kana",
+      "bcp47": "ja-JP",
+      "group": "international",
+      "rtl": false,
+      "capabilities": {
+        "text_translation": "not_tested",
+        "ai_generation": "not_tested",
+        "speech_to_text": "not_tested",
+        "text_to_speech": "not_tested",
+        "pronunciation": "not_tested",
+        "offline_saved_content": "experimental",
+        "offline_generation": "unavailable",
+        "language_detection": "not_tested",
+        "glossary": "unavailable"
+      },
+      "target_release": false
+    },
+    {
+      "code": "zh",
+      "name": "Chinese (Simplified)",
+      "native_name": "简体中文",
+      "script": "Han (Simplified)",
+      "bcp47": "zh-CN",
+      "group": "international",
+      "rtl": false,
+      "capabilities": {
+        "text_translation": "not_tested",
+        "ai_generation": "not_tested",
+        "speech_to_text": "not_tested",
+        "text_to_speech": "not_tested",
+        "pronunciation": "not_tested",
+        "offline_saved_content": "experimental",
+        "offline_generation": "unavailable",
+        "language_detection": "not_tested",
+        "glossary": "unavailable"
+      },
+      "target_release": false
+    },
+    {
+      "code": "ar",
+      "name": "Arabic",
+      "native_name": "العربية",
+      "script": "Arabic",
+      "bcp47": "ar-SA",
+      "group": "international",
+      "rtl": true,
+      "capabilities": {
+        "text_translation": "not_tested",
+        "ai_generation": "not_tested",
+        "speech_to_text": "not_tested",
+        "text_to_speech": "not_tested",
+        "pronunciation": "not_tested",
+        "offline_saved_content": "experimental",
+        "offline_generation": "unavailable",
+        "language_detection": "not_tested",
+        "glossary": "unavailable"
+      },
+      "target_release": false
+    }
+  ]
+}
